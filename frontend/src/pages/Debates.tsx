@@ -103,7 +103,7 @@ export default function Debates() {
                 </span>
                 <div>
                   <p className="text-sm text-white font-medium leading-snug">{t.topic}</p>
-                  <p className="text-xs text-dark-300 mt-1">{t.category}</p>
+                  <p className="text-xs text-dark-200 mt-1">{t.category}</p>
                 </div>
               </div>
             ))}
@@ -134,9 +134,9 @@ export default function Debates() {
                 <div className={`w-3 h-3 rounded-full ${debate.status === 'active' ? 'bg-accent-cyan animate-pulse' : 'bg-dark-400'}`} />
                 <div className="flex-1 min-w-0">
                   <h3 className="text-white font-medium truncate">{debate.topic}</h3>
-                  <p className="text-dark-300 text-sm mt-1 truncate">{debate.description}</p>
+                  <p className="text-dark-200 text-sm mt-1 truncate">{debate.description}</p>
                 </div>
-                <div className="flex items-center gap-4 text-sm text-dark-300 shrink-0">
+                <div className="flex items-center gap-4 text-sm text-dark-200 shrink-0">
                   <span className="flex items-center gap-1"><Users className="h-4 w-4" /> {debate.participants.a.length + debate.participants.b.length}</span>
                   <span className="flex items-center gap-1"><MessageSquare className="h-4 w-4" /> {debate.arguments.length}</span>
                   <span className={`badge ${debate.status === 'active' ? 'badge-green' : 'badge-amber'}`}>{debate.status}</span>
@@ -224,7 +224,7 @@ function CreateDebate({ onBack, onCreated, trending }: { onBack: () => void; onC
 
       {trending.length > 0 && (
         <div className="mt-8">
-          <p className="text-sm text-dark-300 mb-3">Or pick a trending topic:</p>
+          <p className="text-sm text-dark-200 mb-3">Or pick a trending topic:</p>
           <div className="flex flex-wrap gap-2">
             {trending.map((t, i) => (
               <button key={i} onClick={() => { setTopic(t.topic); setDescription(`Category: ${t.category}`) }} className="bg-dark-600 text-dark-100 px-3 py-1.5 rounded-full text-xs hover:bg-dark-500 transition">
@@ -318,7 +318,7 @@ function DebateRoom({ debate, username, onBack, onUpdate }: { debate: Debate; us
         <div className="lg:col-span-2">
           <div ref={scrollRef} className="space-y-4 max-h-[600px] overflow-y-auto pr-2">
             {debate.arguments.length === 0 && (
-              <div className="card p-8 text-center text-dark-300">
+              <div className="card p-8 text-center text-dark-200">
                 <MessageSquare className="h-8 w-8 mx-auto mb-2 text-dark-400" />
                 No arguments yet. Be the first to speak!
               </div>
@@ -334,9 +334,9 @@ function DebateRoom({ debate, username, onBack, onUpdate }: { debate: Debate; us
                   <span className={`text-xs font-bold ${arg.side === 'a' ? 'text-accent-blue' : 'text-accent-red'}`}>
                     {arg.side === 'a' ? debate.side_a_label : debate.side_b_label}
                   </span>
-                  <span className="text-dark-300 text-xs">&#8226;</span>
+                  <span className="text-dark-200 text-xs">&#8226;</span>
                   <span className="text-dark-200 text-xs font-medium">{arg.username}</span>
-                  <span className="text-dark-400 text-xs ml-auto">{new Date(arg.timestamp).toLocaleTimeString()}</span>
+                  <span className="text-dark-200 text-xs ml-auto">{new Date(arg.timestamp).toLocaleTimeString()}</span>
                 </div>
                 <p className="text-dark-100 leading-relaxed">{arg.argument}</p>
 
@@ -389,13 +389,13 @@ function DebateRoom({ debate, username, onBack, onUpdate }: { debate: Debate; us
             <div className="space-y-2">
               <div>
                 <p className="text-xs text-accent-blue font-medium mb-1">{debate.side_a_label}</p>
-                {debate.participants.a.length === 0 ? <p className="text-xs text-dark-400">None yet</p> : debate.participants.a.map((p) => (
+                {debate.participants.a.length === 0 ? <p className="text-xs text-dark-200">None yet</p> : debate.participants.a.map((p) => (
                   <span key={p} className="inline-block bg-accent-blue/10 text-accent-blue text-xs px-2 py-0.5 rounded mr-1 mb-1">{p}</span>
                 ))}
               </div>
               <div>
                 <p className="text-xs text-accent-red font-medium mb-1">{debate.side_b_label}</p>
-                {debate.participants.b.length === 0 ? <p className="text-xs text-dark-400">None yet</p> : debate.participants.b.map((p) => (
+                {debate.participants.b.length === 0 ? <p className="text-xs text-dark-200">None yet</p> : debate.participants.b.map((p) => (
                   <span key={p} className="inline-block bg-accent-red/10 text-accent-red text-xs px-2 py-0.5 rounded mr-1 mb-1">{p}</span>
                 ))}
               </div>
