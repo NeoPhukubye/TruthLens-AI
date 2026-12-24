@@ -83,3 +83,11 @@ async def test_factcheck_success(client, mock_ai_response):
             data = response.json()
             assert len(data["results"]) == 1
             assert data["results"][0]["verdict"] == "supported"
+
+
+@pytest.mark.asyncio
+async def test_leaderboard_is_empty_without_database(client):
+    async with client:
+        response = await client.get("/api/dashboard/leaderboard")
+        assert response.status_code == 200
+        assert response.json() == {"leaderboard": []}
