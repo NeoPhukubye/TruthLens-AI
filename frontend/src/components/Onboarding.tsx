@@ -60,7 +60,7 @@ export default function Onboarding({ onComplete }: { onComplete: () => void }) {
         animate={{ opacity: 1, scale: 1 }}
         className="relative w-full max-w-lg card p-8"
       >
-        <button onClick={handleSkip} className="absolute top-4 right-4 text-dark-300 hover:text-white transition" aria-label="Skip onboarding">
+        <button onClick={handleSkip} className="absolute top-4 right-4 text-dark-200 hover:text-white transition" aria-label="Skip onboarding">
           <X className="h-5 w-5" />
         </button>
 
