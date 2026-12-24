@@ -78,6 +78,10 @@ async def get_dashboard_stats(current_user: User = Depends(get_current_user), db
 
 @router.get("/leaderboard")
 async def get_leaderboard(db: AsyncSession = Depends(get_db)):
+    if db is None:
+        # Progress is only stored in the database, so there is nothing to rank.
+        return {"leaderboard": []}
+
     result = await db.execute(
         select(UserProgress, User.username)
         .join(User, User.id == UserProgress.user_id)
