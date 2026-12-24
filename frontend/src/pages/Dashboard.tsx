@@ -91,13 +91,13 @@ export default function Dashboard() {
         <div className="flex gap-2">
           <button
             onClick={() => setActiveTab('overview')}
-            className={`px-4 py-2 rounded-lg text-sm transition ${activeTab === 'overview' ? 'bg-accent-blue text-white' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'}`}
+            className={`px-4 py-2 rounded-lg text-sm transition ${activeTab === 'overview' ? 'bg-accent-blue-strong text-white' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'}`}
           >
             Overview
           </button>
           <button
             onClick={() => setActiveTab('leaderboard')}
-            className={`px-4 py-2 rounded-lg text-sm transition ${activeTab === 'leaderboard' ? 'bg-accent-blue text-white' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'}`}
+            className={`px-4 py-2 rounded-lg text-sm transition ${activeTab === 'leaderboard' ? 'bg-accent-blue-strong text-white' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'}`}
           >
             <Users className="h-4 w-4 inline mr-1" />Leaderboard
           </button>
@@ -134,7 +134,7 @@ export default function Dashboard() {
                 className="h-full bg-gradient-to-r from-accent-blue to-accent-cyan rounded-full"
               />
             </div>
-            <p className="text-dark-300 text-xs mt-2">{Math.round(xpProgress)}% to Level {data.stats.level + 1}</p>
+            <p className="text-dark-200 text-xs mt-2">{Math.round(xpProgress)}% to Level {data.stats.level + 1}</p>
           </div>
 
           {/* Stat Cards */}
@@ -177,7 +177,7 @@ export default function Dashboard() {
                 ))}
               </div>
             ) : (
-              <div className="text-center py-8 text-dark-300">
+              <div className="text-center py-8 text-dark-200">
                 <Trophy className="h-12 w-12 mx-auto mb-3 opacity-30" />
                 <p>Start analyzing content and taking quizzes to earn badges!</p>
               </div>
@@ -196,12 +196,12 @@ export default function Dashboard() {
               <div className="divide-y divide-dark-600/50">
                 {leaderboard.map((entry, i) => (
                   <div key={entry.username} className={`flex items-center gap-4 px-6 py-4 ${i < 3 ? 'bg-accent-amber/5' : ''}`}>
-                    <span className={`text-lg font-bold w-8 ${i === 0 ? 'text-accent-amber' : i === 1 ? 'text-dark-100' : i === 2 ? 'text-amber-700' : 'text-dark-300'}`}>
+                    <span className={`text-lg font-bold w-8 ${i === 0 ? 'text-accent-amber' : i === 1 ? 'text-dark-100' : i === 2 ? 'text-amber-700' : 'text-dark-200'}`}>
                       #{i + 1}
                     </span>
                     <div className="flex-1">
                       <p className="text-white font-medium">{entry.username}</p>
-                      <p className="text-dark-300 text-xs">Level {entry.level} · {entry.badges_count} badges</p>
+                      <p className="text-dark-200 text-xs">Level {entry.level} · {entry.badges_count} badges</p>
                     </div>
                     <div className="text-right">
                       <p className="text-accent-blue font-bold">{entry.xp} XP</p>
@@ -215,7 +215,7 @@ export default function Dashboard() {
                 ))}
               </div>
             ) : (
-              <div className="text-center py-12 text-dark-300">
+              <div className="text-center py-12 text-dark-200">
                 <Users className="h-12 w-12 mx-auto mb-3 opacity-30" />
                 <p>No one on the leaderboard yet. Be the first!</p>
               </div>

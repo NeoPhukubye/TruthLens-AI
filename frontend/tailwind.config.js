@@ -23,6 +23,7 @@ export default {
         },
         accent: {
           blue: '#4f8fff',
+          'blue-strong': '#2563eb', // behind white text
           cyan: '#06d6a0',
           red: '#ff4757',
           amber: '#ffc048',

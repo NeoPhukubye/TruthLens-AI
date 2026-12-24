@@ -167,9 +167,9 @@ export default function Layout() {
               <Shield className="h-5 w-5 text-accent-blue" />
               <span className="text-dark-200 text-sm">TruthLens AI</span>
             </div>
-            <p className="text-dark-300 text-sm">Built for the UNESCO Media & Information Literacy Hackathon</p>
+            <p className="text-dark-200 text-sm">Built for the UNESCO Media & Information Literacy Hackathon</p>
             <div className="flex items-center space-x-4">
-              <span className="text-dark-300 text-xs">Empowering critical thinkers</span>
+              <span className="text-dark-200 text-xs">Empowering critical thinkers</span>
             </div>
           </div>
         </div>

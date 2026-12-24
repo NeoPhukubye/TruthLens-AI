@@ -35,7 +35,7 @@
     @apply card transition-all duration-300 hover:border-accent-blue/30 hover:shadow-glow hover:-translate-y-0.5;
   }
   .btn-primary {
-    @apply bg-accent-blue text-white font-medium px-6 py-2.5 rounded-lg hover:bg-accent-blue/90 transition-all duration-200 shadow-glow-sm hover:shadow-glow;
+    @apply bg-accent-blue-strong text-white font-medium px-6 py-2.5 rounded-lg hover:bg-accent-blue-strong/90 transition-all duration-200 shadow-glow-sm hover:shadow-glow;
   }
   .btn-secondary {
     @apply bg-dark-600 text-gray-200 font-medium px-6 py-2.5 rounded-lg border border-dark-400 hover:border-accent-blue/50 hover:text-white transition-all duration-200;

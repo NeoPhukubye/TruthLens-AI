@@ -65,7 +65,7 @@ export default function Accessibility() {
               key={code}
               onClick={() => setLanguage(code)}
               className={`px-4 py-2 rounded-full text-sm transition-all duration-200 ${
-                language === code ? 'bg-accent-blue text-white shadow-glow-sm' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'
+                language === code ? 'bg-accent-blue-strong text-white shadow-glow-sm' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'
               }`}
               aria-pressed={language === code}
             >
@@ -111,13 +111,13 @@ export default function Accessibility() {
             )}
             {voiceResult && (
               <div className="bg-dark-700 rounded-lg p-4 border border-dark-500">
-                <p className="text-xs text-dark-300 mb-1">You said:</p>
+                <p className="text-xs text-dark-200 mb-1">You said:</p>
                 <p className="text-white font-medium">{voiceResult}</p>
               </div>
             )}
           </div>
         ) : (
-          <p className="text-dark-300">Voice recognition is not supported in this browser. Try Chrome or Edge.</p>
+          <p className="text-dark-200">Voice recognition is not supported in this browser. Try Chrome or Edge.</p>
         )}
       </section>
 

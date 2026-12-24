@@ -58,7 +58,7 @@ export default function ImageCompare() {
       <h1 className="section-title mb-2">Image Comparison</h1>
       <p className="text-dark-200 text-lg mb-8">
         Compare two images to detect manipulation, editing, or deepfake alterations.
-        <span className="block text-sm text-dark-300 mt-1">UNESCO MIL Competency 6: Visual Literacy - Understanding how images can be altered to mislead</span>
+        <span className="block text-sm text-dark-200 mt-1">UNESCO MIL Competency 6: Visual Literacy - Understanding how images can be altered to mislead</span>
       </p>
 
       <div className="grid md:grid-cols-2 gap-6 mb-8">
@@ -77,7 +77,7 @@ export default function ImageCompare() {
             <div className="space-y-3 py-8">
               <Upload className="h-10 w-10 text-dark-300 group-hover:text-accent-cyan mx-auto transition" />
               <p className="text-dark-100 font-medium">Upload Original Image</p>
-              <p className="text-xs text-dark-300">The source or trusted version</p>
+              <p className="text-xs text-dark-200">The source or trusted version</p>
             </div>
           )}
         </div>
@@ -97,7 +97,7 @@ export default function ImageCompare() {
             <div className="space-y-3 py-8">
               <Upload className="h-10 w-10 text-dark-300 group-hover:text-accent-amber mx-auto transition" />
               <p className="text-dark-100 font-medium">Upload Suspect Image</p>
-              <p className="text-xs text-dark-300">The potentially manipulated version</p>
+              <p className="text-xs text-dark-200">The potentially manipulated version</p>
             </div>
           )}
         </div>
