@@ -101,7 +101,7 @@ export default function Analyze() {
               key={type}
               onClick={() => setContentType(type)}
               className={`px-4 py-1.5 rounded-full text-sm capitalize transition-all duration-200 ${
-                contentType === type ? 'bg-accent-blue text-white shadow-glow-sm' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'
+                contentType === type ? 'bg-accent-blue-strong text-white shadow-glow-sm' : 'bg-dark-600 text-dark-100 hover:bg-dark-500'
               }`}
             >
               {type}
@@ -181,11 +181,11 @@ export default function Analyze() {
                           <div className="mt-2 space-y-2">
                             <div className="flex items-center gap-2">
                               <span className={`text-xs font-bold uppercase ${verdict!.text}`}>{verdict!.label}</span>
-                              <span className="text-dark-300 text-xs">({Math.round(factResult.confidence * 100)}% confidence)</span>
+                              <span className="text-dark-200 text-xs">({Math.round(factResult.confidence * 100)}% confidence)</span>
                             </div>
                             <p className="text-dark-200 text-sm">{factResult.reasoning}</p>
                             {factResult.sources.length > 0 && (
-                              <div className="text-xs text-dark-300">
+                              <div className="text-xs text-dark-200">
                                 <span className="font-medium">Sources:</span> {factResult.sources.join(', ')}
                               </div>
                             )}
