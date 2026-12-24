@@ -83,7 +83,7 @@ export default function ImageDetector() {
               <Upload className="h-10 w-10 text-dark-300 group-hover:text-accent-blue transition" />
             </div>
             <p className="text-dark-100 font-medium">{t.imageDetector.upload}</p>
-            <p className="text-sm text-dark-300">Drag & drop or click to browse (JPG, PNG, WebP)</p>
+            <p className="text-sm text-dark-200">Drag & drop or click to browse (JPG, PNG, WebP)</p>
           </div>
         )}
       </div>
