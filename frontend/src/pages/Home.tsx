@@ -137,7 +137,7 @@ export default function Home() {
                 transition={{ delay: 0.2 + i * 0.1 }}
                 className="text-center"
               >
-                <span className="text-5xl font-bold text-dark-500 font-mono">{item.step}</span>
+                <span className="text-5xl font-bold text-dark-200 font-mono">{item.step}</span>
                 <h3 className="text-lg font-semibold text-white mt-4 mb-2">{item.title}</h3>
                 <p className="text-dark-200">{item.description}</p>
               </motion.div>
